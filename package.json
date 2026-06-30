@@ -1,0 +1,15 @@
+{
+  "name": "vite-plus-help-message-mismatch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "localhelp": "vp dev --help"
+  },
+  "keywords": [],
+  "author": "",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "vite-plus": "^0.2.1"
+  }
+}
